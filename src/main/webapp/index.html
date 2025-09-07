@@ -1,12 +1,76 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>DevOps Java WebApp</title>
-
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Word Count Analyzer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: linear-gradient(135deg, #0a0a0a, #1f1f1f, #2b2b2b);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            color: #fff;
+        }
+        .container {
+            background-color: #111;
+            padding: 50px 60px;
+            border-radius: 25px;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.8);
+            max-width: 500px;
+            width: 100%;
+            text-align: center;
+        }
+        h1 {
+            color: #ff4b5c;
+            margin-bottom: 40px;
+            font-size: 2rem;
+            letter-spacing: 1px;
+        }
+        input[type="text"] {
+            width: 100%;
+            padding: 18px 20px;
+            margin-bottom: 25px;
+            border-radius: 15px;
+            border: none;
+            box-shadow: inset 0 6px 12px rgba(0,0,0,0.7);
+            font-size: 1rem;
+            background-color: #222;
+            color: #fff;
+        }
+        input[type="text"]::placeholder {
+            color: #888;
+        }
+        button {
+            padding: 18px 35px;
+            font-size: 1rem;
+            border: none;
+            border-radius: 50px;
+            background-color: #ff4b5c;
+            color: #fff;
+            cursor: pointer;
+            box-shadow: 0 12px 30px rgba(0,0,0,0.7);
+            transition: all 0.3s;
+        }
+        button:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 16px 40px rgba(0,0,0,0.9);
+            background-color: #ff2e40;
+        }
+    </style>
 </head>
-<body style="background-color:#66ff99;text-align:center">
-<h1>This is a Sample Java Web for group 15!!!!!!!!!!!!!!!!</h1>
-<h2>welcomeguys!!!!!!!!!!!!!!!</h1>
+<body>
+    <div class="container">
+        <h1>Word Count Analyzer</h1>
+        <form action="wordcount" method="post">
+            <input type="text" name="inputText" placeholder="Type your text here..." required>
+            <br>
+            <button type="submit">Analyze</button>
+        </form>
+    </div>
 </body>
 </html>
